@@ -1,0 +1,16 @@
+RewriteEngine On
+
+# 1. Redirecionar WWW para SEM WWW
+RewriteCond %{HTTP_HOST} ^www\.(.*)$ [NC]
+RewriteRule ^(.*)$ https://%1/$1 [R=301,L]
+
+# 2. Remover a extensão .html das URLs
+# Se a requisição for para um arquivo .html, redirecionar para a versão sem extensão
+RewriteCond %{THE_REQUEST} /([^.]+)\.html [NC]
+RewriteRule ^ /%1 [NC,L,R=301]
+
+# Se a URL não tiver extensão, mas o arquivo .html existir no servidor, servir o arquivo silenciosamente
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}\.html -f
+RewriteRule ^(.*)$ $1.html [L]
