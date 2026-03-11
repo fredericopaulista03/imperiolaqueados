@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projetos e Inspirações | Galeria Império Vidros Laqueados BH</title>
+    <link rel="icon" type="image/png" href="assets/logo/favicon.png">
+    <meta name="description"
+        content="Confira nossa galeria de projetos em Belo Horizonte. Vidro laqueado e jateado aplicados em cozinhas, móveis e áreas de luxo. Inspiração arquitetônica em BH.">
+    <link rel="canonical" href="https://imperiolaqueados.com.br/projetos.html">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Galeria de Projetos | Império Vidros Laqueados BH">
+    <meta property="og:description"
+        content="Explore o portfólio da Império Vidros em Belo Horizonte. Obras que definem o luxo contemporâneo.">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/styles.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    },
+                    colors: {
+                        gold: '#C9A24A',
+                        'gold-dark': '#9C7A2F',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="bg-black text-white font-sans">
+
+    <!-- Header -->
+    <header class="glass-nav py-3 transition-all duration-300">
+        <div class="container mx-auto px-6 flex justify-between items-center">
+            <a href="index.html" class="flex items-center">
+                <img src="assets/logo/logo.png" alt="Império Vidros Laqueados"
+                    class="h-16 md:h-24 w-auto drop-shadow-[0_0_10px_rgba(201,162,74,0.3)]">
+            </a>
+
+            <nav class="hidden md:flex space-x-8 items-center font-medium">
+                <a href="index.html" class="hover:text-gold transition-colors">Home</a>
+                <a href="vidro-laqueado.html" class="hover:text-gold transition-colors">Laqueado</a>
+                <a href="vidro-jateado.html" class="hover:text-gold transition-colors">Jateado</a>
+                <a href="projetos.html" class="text-gold">Projetos</a>
+                <a href="sobre.html" class="hover:text-gold transition-colors">Sobre</a>
+                <a href="contato.html"
+                    class="btn-gold !py-2 !px-6 text-sm border border-gold/50 shadow-[0_0_15px_rgba(201,162,74,0.2)]">Orçamento</a>
+            </nav>
+
+            <button onclick="document.getElementById('mobile-menu').classList.remove('hidden')"
+                class="md:hidden text-gold p-2">
+                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7">
+                    </path>
+                </svg>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu"
+        class="hidden fixed inset-0 bg-black z-[60] flex flex-col items-center justify-center space-y-8 text-2xl font-serif">
+        <button onclick="document.getElementById('mobile-menu').classList.add('hidden')"
+            class="absolute top-6 right-6 text-gold">
+            <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+            </svg>
+        </button>
+        <a href="index.html" class="hover:text-gold">Home</a>
+        <a href="vidro-laqueado.html" class="hover:text-gold">Vidro Laqueado</a>
+        <a href="vidro-jateado.html" class="hover:text-gold">Vidro Jateado</a>
+        <a href="projetos.html" class="text-gold">Projetos</a>
+        <a href="sobre.html" class="hover:text-gold">Sobre</a>
+        <a href="contato.html" class="btn-gold !text-lg">Solicitar Orçamento</a>
+    </div>
+
+    <!-- Page Title -->
+    <section class="py-32 bg-black overflow-hidden relative">
+        <div class="absolute top-0 right-0 w-1/2 h-full bg-gold/5 blur-[120px] rounded-full translate-x-1/2"></div>
+        <div class="container mx-auto px-6 relative z-10">
+            <h1 class="text-6xl md:text-9xl font-bold italic tracking-tighter leading-none mb-12 reveal-on-scroll">
+                Portfólio <span class="gold-text">BH</span>
+            </h1>
+            <p class="text-2xl text-gray-400 max-w-2xl font-light reveal-on-scroll delay-200">
+                Uma curadoria de obras que definem o luxo contemporâneo em Belo Horizonte.
+            </p>
+        </div>
+    </section>
+
+    <!-- Filters -->
+    <section class="pb-12 bg-black">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-wrap justify-center gap-4 mt-12 mb-8">
+                <button class="filter-btn bg-gold text-black px-6 py-2 rounded-full font-bold transition-all"
+                    data-filter="all">Todos</button>
+                <!-- <button
+                    class="filter-btn border border-gold/30 text-gold px-6 py-2 rounded-full font-bold transition-all hover:bg-gold/10"
+                    data-filter="cozinha">Cozinhas</button>
+                <button
+                    class="filter-btn border border-gold/30 text-gold px-6 py-2 rounded-full font-bold transition-all hover:bg-gold/10"
+                    data-filter="portas">Portas</button>
+                <button
+                    class="filter-btn border border-gold/30 text-gold px-6 py-2 rounded-full font-bold transition-all hover:bg-gold/10"
+                    data-filter="painel">Painéis</button>
+                <button
+                    class="filter-btn border border-gold/30 text-gold px-6 py-2 rounded-full font-bold transition-all hover:bg-gold/10"
+                    data-filter="comercial">Comercial</button> -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Grid -->
+    <section class="py-12 pb-32">
+        <div class="container mx-auto px-6">
+            <div class="masonry-grid flex-1">
+                <!-- Project 1 -->
+                <div class="masonry-item cursor-pointer group" data-category="cozinha">
+                    <img src="assets/images/hero.png" alt="Cozinha Laqueada Premium">
+                    <div class="masonry-overlay text-white">
+                        <span class="text-xs uppercase tracking-widest font-bold text-gold">Vidro Laqueado</span>
+                        <h3 class="text-2xl font-bold mt-1">Cozinha Planejada Black Piano</h3>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="masonry-item cursor-pointer group" data-category="portas">
+                    <img src="assets/images/porta de vidro jateado.webp" alt="Porta de Vidro Jateada">
+                    <div class="masonry-overlay text-white">
+                        <span class="text-xs uppercase tracking-widest font-bold text-gold">Vidro Jateado</span>
+                        <h3 class="text-2xl font-bold mt-1">Porta de Vidro Jateada</h3>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="masonry-item cursor-pointer group" data-category="painel">
+                    <img src="assets/images/painel de vidro laqueado.webp" alt="Painel em Vidro Laqueado">
+                    <div class="masonry-overlay text-white">
+                        <span class="text-xs uppercase tracking-widest font-bold text-gold">Decoração</span>
+                        <h3 class="text-2xl font-bold mt-1">Painel de TV em Cristal Laqueado</h3>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="masonry-item cursor-pointer group" data-category="comercial">
+                    <img src="assets/images/divisória de vidro laqueado.webp" alt="Divisória de Escritório">
+                    <div class="masonry-overlay text-white">
+                        <span class="text-xs uppercase tracking-widest font-bold text-gold">Corporativo</span>
+                        <h3 class="text-2xl font-bold mt-1">Divisórias de Alto Padrão Savassi</h3>
+                    </div>
+                </div>
+
+                <!-- Project 5 -->
+                <div class="masonry-item cursor-pointer group" data-category="cozinha">
+                    <img src="assets/images/tampo de mesa laqueado bh.webp" alt="Tampo de Mesa Laqueado">
+                    <div class="masonry-overlay text-white">
+                        <span class="text-xs uppercase tracking-widest font-bold text-gold">Mobiliário</span>
+                        <h3 class="text-2xl font-bold mt-1">Tampo de Mesa em Vidro Laqueado</h3>
+                    </div>
+                </div>
+
+                <!-- Project 6 -->
+                <div class="masonry-item cursor-pointer group" data-category="painel">
+                    <img src="assets/images/service-jateado.png" alt="Revestimento de Parede">
+                    <div class="masonry-overlay text-white">
+                        <span class="text-xs uppercase tracking-widest font-bold text-gold">Revestimento</span>
+                        <h3 class="text-2xl font-bold mt-1">Parede de Vidro Jateado</h3>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-20">
+                <p class="text-gray-400 mb-8 italic">Estes são apenas alguns dos nossos trabalhos recentes.</p>
+                <a href="https://wa.me/5531994153211" class="btn-gold">Ver mais no WhatsApp</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black py-16 border-t border-white/10">
+        <div class="container mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-12">
+            <div class="col-span-1 md:col-span-2">
+                <span class="text-3xl font-serif font-bold text-gold italic block mb-6">Império Vidros Laqueados</span>
+                <p class="text-gray-400 max-w-sm">Dando cor e vida ao seu projeto com vidros decorativos de alto padrão
+                    em Belo Horizonte. Qualidade e sofisticação desde a fabricação até a installation.</p>
+            </div>
+            <div>
+                <h4 class="text-white font-bold mb-6 uppercase tracking-wider">Links Úteis</h4>
+                <ul class="space-y-4 text-gray-400">
+                    <li><a href="vidro-laqueado.html" class="hover:text-gold transition-colors">Vidro Laqueado</a></li>
+                    <li><a href="vidro-jateado.html" class="hover:text-gold transition-colors">Vidro Jateado</a></li>
+                    <li><a href="projetos.html" class="hover:text-gold transition-colors">Portfólio</a></li>
+                    <li><a href="blog.html" class="hover:text-gold transition-colors">Dicas e Blog</a></li>
+                    <li><a href="politica-privacidade.html" class="hover:text-gold transition-colors">Política de
+                            Privacidade</a></li>
+                    <li><a href="termos-uso.html" class="hover:text-gold transition-colors">Termos de Uso</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-white font-bold mb-6 uppercase tracking-wider">Contato</h4>
+                <ul class="space-y-4 text-gray-400">
+                    <li>Av. Amazonas, 8364 - Loja A</li>
+                    <li>Gameleira, Belo Horizonte - MG</li>
+                    <li>(31) 99415-3211</li>
+                    <li>contato@imperiolaqueados.com.br</li>
+                    <li>Seg - Sex: 08h às 18h</li>
+                </ul>
+            </div>
+        </div>
+        <div
+            class="container mx-auto px-6 mt-16 pt-8 border-t border-white/5 flex flex-col md:flex-row justify-between items-center text-gray-500 text-sm">
+            <p>&copy; 2026 Império Vidros Laqueados. Todos os direitos reservados. Desenvolvido por <a
+                    href="https://fredericomoura.com.br" class="hover:text-gold transition-all"
+                    target="_blank">Frederico Moura</a></p>
+            <div class="mt-4 md:mt-0 space-x-6">
+                <a href="politica-privacidade.html" class="hover:text-gold transition-colors">Políticas de
+                    Privacidade</a>
+                <a href="termos-uso.html" class="hover:text-gold transition-colors">Termos de Uso</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/gallery.js"></script>
+
+    <!-- WhatsApp Float -->
+    <a href="https://wa.me/5531994153211" target="_blank" class="whatsapp-float">
+        <svg class="w-10 h-10" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path
+                d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.438 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" />
+        </svg>
+    </a>
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "CollectionPage",
+          "@id": "https://imperiolaqueados.com.br/projetos.html",
+          "url": "https://imperiolaqueados.com.br/projetos.html",
+          "name": "Nossos Projetos | Império Vidros Laqueados",
+          "isPartOf": { "@id": "https://imperiolaqueados.com.br/#website" },
+          "breadcrumb": { "@id": "https://imperiolaqueados.com.br/projetos.html#breadcrumb" }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://imperiolaqueados.com.br/projetos.html#breadcrumb",
+          "itemListElement": [
+            { "@type": "ListItem", "position": 1, "item": { "@id": "https://imperiolaqueados.com.br/", "name": "Home" } },
+            { "@type": "ListItem", "position": 2, "item": { "@id": "https://imperiolaqueados.com.br/projetos.html", "name": "Projetos" } }
+          ]
+        }
+      ]
+    }
+    </script>
+</body>
+
+</html>
