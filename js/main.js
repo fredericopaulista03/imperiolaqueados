@@ -66,4 +66,16 @@ document.addEventListener('DOMContentLoaded', () => {
             });
         });
     });
+    // WhatsApp Dynamic Message
+    const whatsappLinks = document.querySelectorAll('a[href*="wa.me"]');
+    whatsappLinks.forEach(link => {
+        link.addEventListener('click', function(e) {
+            e.preventDefault();
+            const baseUrl = this.getAttribute('href').split('?')[0];
+            const currentUrl = window.location.href;
+            const message = encodeURIComponent(`quero obter mais informações sobre ${currentUrl}`);
+            const finalUrl = `${baseUrl}?text=${message}`;
+            window.open(finalUrl, '_blank');
+        });
+    });
 });
